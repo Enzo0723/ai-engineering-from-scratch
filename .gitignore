@@ -63,3 +63,22 @@ catalog.json
 site/sitemap.xml
 site/llms.txt
 site/build-meta.js
+
+# Python virtual environments
+.venv/
+__pycache__/
+*.pyc
+
+# Node.js dependencies
+node_modules/
+
+# Model checkpoints and weights
+*.pt
+*.pth
+*.safetensors
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
