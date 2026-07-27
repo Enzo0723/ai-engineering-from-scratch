@@ -8,7 +8,7 @@ def inspect_mrpc():
     """练习1：加载 GLUE/MRPC 并查看前5条数据。"""
     print("\n=== GLUE / MRPC ===")
 
-    dataset = load_dataset("glue", "mrpc")
+    dataset = load_dataset("nyu-mll/glue", "mrpc")
     print(dataset)
 
     for index, example in enumerate(dataset["train"].select(range(5))):
@@ -47,7 +47,7 @@ def compare_formats():
     """练习3：比较CSV和Parquet文件大小。"""
     print("\n=== CSV 和 Parquet 对比 ===")
 
-    dataset = load_dataset("glue", "mrpc", split="train")
+    dataset = load_dataset("nyu-mll/glue", "mrpc", split="train")
 
     os.makedirs("data", exist_ok=True)
 
@@ -69,7 +69,7 @@ def create_split():
     """练习4：创建可复现的70/15/15数据集划分。"""
     print("\n=== 70/15/15 split ===")
 
-    dataset = load_dataset("glue", "mrpc", split="train")
+    dataset = load_dataset("nyu-mll/glue", "mrpc", split="train")
 
     first_split = dataset.train_test_split(
         test_size=0.30,

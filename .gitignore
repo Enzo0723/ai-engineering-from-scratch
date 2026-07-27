@@ -82,3 +82,12 @@ node_modules/
 
 # Environment variables and secrets
 .env
+data/*.csv
+data/*.json
+data/*.parquet
+models/
+*.bin
+*.pt
+*.pth
+*.onnx
+*.safetensors
